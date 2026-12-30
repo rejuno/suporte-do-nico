@@ -25,6 +25,15 @@ Ajustes no seu site WordPress, sempre com a aprovação de uma pessoa.
 | Plugin do WordPress | PHP |
 | Testes | JUnit, Testcontainers, Vitest, Playwright e PHPUnit |
 
+## Ligar no computador
+
+Você precisa do Java 25 e do Docker aberto.
+
+1. Copie o arquivo `.env.example` com o nome `.env` e troque a senha.
+2. Na raiz do projeto, ligue o banco: `docker compose up -d --wait`
+3. Na pasta `backend`, ligue o servidor: `./mvnw spring-boot:run`
+4. Abra http://localhost:8080/health. A resposta deve ser `{"status":"ok"}`.
+
 ## Documentos
 
 - [Plano e regras do sistema](docs/plano.md)

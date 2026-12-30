@@ -11,7 +11,7 @@ As regras do sistema estão em [plano.md](plano.md).
 | Etapa | Subpassos prontos | Horas estimadas |
 |---|---|---|
 | 0. Preparação | ✅ 9 de 9 | feito |
-| 1. Base | 26 de 65 | 9 |
+| 1. Base | 37 de 65 | 9 |
 | 2. Contas e chat | 0 de 63 | 20 |
 | 3. Pedido completo, sem IA | 0 de 77 | 24 |
 | 4. Inteligência artificial | 0 de 44 | 17 |
@@ -80,17 +80,17 @@ As regras do sistema estão em [plano.md](plano.md).
 
 ### 1.4 Criar o banco
 
-- [ ] **1.4.1** Criar o `docker-compose.yml` com o PostgreSQL
-- [ ] **1.4.2** Criar o `.env.example`, sem nenhum segredo
-- [ ] **1.4.3** Criar o seu `.env`
-- [ ] **1.4.4** Ligar o banco com um comando
-- [ ] **1.4.5** Conectar o Spring ao banco
-- [ ] **1.4.6** Criar a primeira migração com o Flyway: a tabela de agências
-- [ ] **1.4.7** Criar a classe Java que representa a tabela
-- [ ] **1.4.8** Criar o repositório, que busca e grava
-- [ ] **1.4.9** Testar com um PostgreSQL de verdade, usando o Testcontainers
-- [ ] **1.4.10** Criar os dados de exemplo
-- [ ] **1.4.11** Ver a tabela preenchida
+- [x] **1.4.1** Criar o `docker-compose.yml` com o PostgreSQL ✅
+- [x] **1.4.2** Criar o `.env.example`, sem nenhum segredo ✅
+- [x] **1.4.3** Criar o seu `.env` ✅
+- [x] **1.4.4** Ligar o banco com um comando ✅
+- [x] **1.4.5** Conectar o Spring ao banco ✅
+- [x] **1.4.6** Criar a primeira migração com o Flyway: a tabela de agências ✅
+- [x] **1.4.7** Criar a classe Java que representa a tabela ✅
+- [x] **1.4.8** Criar o repositório, que busca e grava ✅
+- [x] **1.4.9** Testar com um PostgreSQL de verdade, usando o Testcontainers ✅
+- [x] **1.4.10** Criar os dados de exemplo ✅
+- [x] **1.4.11** Ver a tabela preenchida ✅
 
 ### 1.5 Criar o site
 
