@@ -11,7 +11,7 @@ As regras do sistema estão em [plano.md](plano.md).
 | Etapa | Subpassos prontos | Horas estimadas |
 |---|---|---|
 | 0. Preparação | ✅ 9 de 9 | feito |
-| 1. Base | 7 de 46 | 5 |
+| 1. Base | 10 de 46 | 5 |
 | 2. Contas e chat | 0 de 54 | 12 |
 | 3. Pedido completo, sem IA | 0 de 77 | 16 |
 | 4. Inteligência artificial | 0 de 41 | 12 |
@@ -52,9 +52,9 @@ As regras do sistema estão em [plano.md](plano.md).
 - [x] **1.1.5** Adicionar as licenças: MIT no sistema e GPL no plugin ✅
 - [x] **1.1.6** Conferir a lista de arquivos antes de salvar ✅
 - [x] **1.1.7** Fazer o primeiro commit ✅
-- [ ] **1.1.8** 👩 Criar o repositório público no GitHub
-- [ ] **1.1.9** 👩 Dar o ok para enviar o projeto
-- [ ] **1.1.10** Enviar e conferir no site do GitHub
+- [x] **1.1.8** 👩 Criar o repositório público no GitHub ✅
+- [x] **1.1.9** 👩 Dar o ok para enviar o projeto ✅
+- [x] **1.1.10** Enviar e conferir no site do GitHub ✅
 - [ ] **1.1.11** Proteger a `main`: mudança só entra por Pull Request
 
 ### 1.2 Criar o servidor
