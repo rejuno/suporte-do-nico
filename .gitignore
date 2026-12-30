@@ -10,6 +10,8 @@ node_modules/
 vendor/
 dist/
 build/
+target/
+.angular/
 coverage/
 playwright-report/
 test-results/
@@ -26,8 +28,3 @@ Thumbs.db
 
 # Aulas e anotações de estudo da Renata
 aprender/
-
-# Estas skills não informam licença: ficam só neste computador
-.claude/skills/better-auth-best-practices/
-.claude/skills/better-auth-security-best-practices/
-.claude/skills/organization-best-practices/

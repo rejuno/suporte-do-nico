@@ -8,14 +8,15 @@ Estas ficam em `.claude/skills` e só valem nesta pasta.
 | Skill | Para que serve aqui | O que você aprende |
 |---|---|---|
 | `frontend-design` | Desenhar o chat e o painel com identidade própria | Cor, letra e hierarquia na tela |
-| `vercel-react-best-practices` | Escrever um React rápido | Evitar buscas em fila e telas redesenhadas à toa |
+| `angular-developer` | Escrever as telas do jeito atual. É da equipe do Angular | Componentes, signals, formulários e rotas |
+| `spring-boot-skill` | Escrever o servidor em Java | Camadas, banco, rotas e testes no Spring Boot 4 |
 | `supabase-postgres-best-practices` | Criar o banco PostgreSQL | Índices, travas e separação de dados |
-| `better-auth-best-practices` | Montar o login, com senha e com Google | Sessão, cookies e OAuth |
-| `better-auth-security-best-practices` | Proteger o login | Limite de tentativas e proteção contra pedidos forjados |
-| `organization-best-practices` | Separar cliente, desenvolvedor e empresa | Papéis e permissões |
+| `authentication-authorization` | Desenhar o login e separar cliente, desenvolvedor e empresa | Sessão, papéis e o que testar em cada permissão |
 | `test-driven-development` | Escrever o teste antes do código | O ciclo falha, passa, melhora |
 | `systematic-debugging` | Achar a causa antes de corrigir um erro | Investigar com método |
 | `verification-before-completion` | Só dizer "pronto" com prova | Conferir antes de afirmar |
+
+Saíram em 30/12/2026, com a troca para Angular e Java: `vercel-react-best-practices`, `better-auth-best-practices`, `better-auth-security-best-practices` e `organization-best-practices`. A `spring-boot-skill` e a `authentication-authorization` são de Siva Prasad Reddy, que ensina Spring Boot. Elas não são oficiais do Spring: não achamos uma oficial.
 
 O Claude desta conta já tem `claude-api`, para a parte da IA, e `security-review` e `code-review`, para revisar o código.
 
@@ -83,8 +84,8 @@ Baixadas em 30/12/2026, sem alterar os arquivos. Algumas pastas mudaram de nome.
 | https://github.com/WordPress/agent-skills | `e6d9f2b65f9d18c991c697423268418bf73cd498` | GPL |
 | https://github.com/trailofbits/skills | `c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5` | CC BY-SA 4.0 |
 | https://github.com/anthropics/skills | `719bc4d770751e89b8937629f83a2f87bcdef070` | No arquivo `LICENSE.txt` da skill |
-| https://github.com/vercel-labs/agent-skills | `18e8440f8e9eebe072fe1617bf19af957e942a97` | MIT |
+| https://github.com/angular/skills | `f820221cde3219434693152d046c79abdd3ede9f` | MIT |
+| https://github.com/sivaprasadreddy/sivalabs-agent-skills | `e590576810bec72b20ed3d252eac43bfcd602551` | MIT |
 | https://github.com/supabase/agent-skills | `c9be0e931b7930f7d02126d04774d904c381e7d7` | MIT |
 | https://github.com/obra/superpowers | `522986dabe61efd8bee711a6ffe30df679cf6195` | MIT |
 | https://github.com/mattpocock/skills | `558baad362af1352fb24c7998d758ba15ed8d581` | MIT |
-| https://github.com/better-auth/skills | `20c9e88a5c007461a703f1c213572b073196113e` | Não informada: fora do Git, pelo `.gitignore` |

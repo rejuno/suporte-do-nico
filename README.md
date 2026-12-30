@@ -17,16 +17,19 @@ Ajustes no seu site WordPress, sempre com a aprovação de uma pessoa.
 
 | Parte | Tecnologia |
 |---|---|
-| Site e painel | React, TypeScript, Vite e Tailwind |
-| Servidor | Node.js, Express e Zod |
-| Banco e fila | PostgreSQL e Prisma |
+| Site e painel | Angular 22, TypeScript e Angular Material |
+| Servidor | Java 25 e Spring Boot 4.2 |
+| Banco e fila | PostgreSQL, Spring Data JPA e Flyway |
+| Login | Spring Security |
+| Inteligência artificial | Spring AI, com Ollama ou um serviço online |
 | Plugin do WordPress | PHP |
-| Testes | Vitest, Playwright e PHPUnit |
+| Testes | JUnit, Testcontainers, Vitest, Playwright e PHPUnit |
 
 ## Documentos
 
 - [Plano e regras do sistema](docs/plano.md)
 - [Passo a passo](docs/passo-a-passo.md)
+- [Por que Angular e Java](docs/decisoes/0001-angular-e-java.md)
 - [Skills usadas para programar com IA](docs/skills.md)
 
 ## Licença
