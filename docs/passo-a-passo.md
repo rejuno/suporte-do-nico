@@ -11,14 +11,14 @@ As regras do sistema estão em [plano.md](plano.md).
 | Etapa | Subpassos prontos | Horas estimadas |
 |---|---|---|
 | 0. Preparação | ✅ 9 de 9 | feito |
-| 1. Base | 10 de 46 | 5 |
-| 2. Contas e chat | 0 de 54 | 12 |
-| 3. Pedido completo, sem IA | 0 de 77 | 16 |
-| 4. Inteligência artificial | 0 de 41 | 12 |
-| 5. Plugin do WordPress | 0 de 52 | 18 |
-| 6. Página do recrutador | 0 de 38 | 12 |
-| 7. Segurança e publicação | 0 de 32 | 8 |
-| 8. Mostrar o projeto | 0 de 24 | 7 |
+| 1. Base | 11 de 65 | 9 |
+| 2. Contas e chat | 0 de 63 | 20 |
+| 3. Pedido completo, sem IA | 0 de 77 | 24 |
+| 4. Inteligência artificial | 0 de 44 | 17 |
+| 5. Página do recrutador | 0 de 38 | 14 |
+| 6. Segurança e publicação | 0 de 33 | 14 |
+| 7. Plugin do WordPress | 0 de 61 | 24 |
+| 8. Mostrar o projeto | 0 de 24 | 8 |
 
 ---
 
@@ -55,57 +55,82 @@ As regras do sistema estão em [plano.md](plano.md).
 - [x] **1.1.8** 👩 Criar o repositório público no GitHub ✅
 - [x] **1.1.9** 👩 Dar o ok para enviar o projeto ✅
 - [x] **1.1.10** Enviar e conferir no site do GitHub ✅
-- [ ] **1.1.11** Proteger a `main`: mudança só entra por Pull Request
+- [ ] **1.1.11** 👩 Proteger a `main`: mudança só entra por Pull Request
+- [x] **1.1.12** Trocar o plano para Angular e Java ✅
 
-### 1.2 Criar o servidor
+### 1.2 Preparar o computador
 
-- [ ] **1.2.1** Criar a pasta `backend` e o `package.json`
-- [ ] **1.2.2** Instalar o Express, o Zod e o TypeScript
-- [ ] **1.2.3** Configurar o TypeScript
-- [ ] **1.2.4** Configurar o lint e a formatação
-- [ ] **1.2.5** Criar o arquivo que liga o servidor
-- [ ] **1.2.6** Criar a rota `/health`
-- [ ] **1.2.7** Escrever o teste da rota `/health`
-- [ ] **1.2.8** Abrir `/health` no navegador e ver a resposta
+- [ ] **1.2.1** 👩 Dar o ok para instalar o Java 25
+- [ ] **1.2.2** Instalar o Java 25 e conferir a versão
+- [ ] **1.2.3** Instalar no VS Code as extensões de Java e de Angular
+- [ ] **1.2.4** Escrever e rodar o primeiro programa em Java
+- [ ] **1.2.5** Comparar esse programa com o mesmo em JavaScript
 
-### 1.3 Criar o banco
+### 1.3 Criar o servidor
 
-- [ ] **1.3.1** Criar o `docker-compose.yml` com o PostgreSQL
-- [ ] **1.3.2** Criar o `.env.example`, sem nenhum segredo
-- [ ] **1.3.3** Criar o seu `.env`
-- [ ] **1.3.4** Ligar o banco com um comando
-- [ ] **1.3.5** Instalar o Prisma e conectar ao banco
-- [ ] **1.3.6** Criar a primeira tabela, a de agências
-- [ ] **1.3.7** Rodar a primeira migração
-- [ ] **1.3.8** Criar o comando de dados de exemplo
-- [ ] **1.3.9** Ver a tabela preenchida
+- [ ] **1.3.1** Gerar a pasta `backend` com o Spring Boot
+- [ ] **1.3.2** Conhecer cada pasta e arquivo que nasceu
+- [ ] **1.3.3** Ligar o servidor pela primeira vez
+- [ ] **1.3.4** Entender o `pom.xml`, a lista de dependências
+- [ ] **1.3.5** Configurar a formatação automática do código
+- [ ] **1.3.6** Criar a rota `/health`
+- [ ] **1.3.7** Escrever o teste da rota `/health`
+- [ ] **1.3.8** Abrir `/health` no navegador e ver a resposta
+- [ ] **1.3.9** Causar um erro e aprender a ler a mensagem do Java
 
-### 1.4 Criar o site
+### 1.4 Criar o banco
 
-- [ ] **1.4.1** Criar a pasta `frontend` com React, TypeScript e Vite
-- [ ] **1.4.2** Instalar o Tailwind
-- [ ] **1.4.3** Escolher as cores, combinando com o Nico
-- [ ] **1.4.4** Escolher a letra e os tamanhos
-- [ ] **1.4.5** Criar a primeira página
-- [ ] **1.4.6** Chamar o servidor e mostrar a resposta
-- [ ] **1.4.7** Mostrar um aviso quando o servidor não responder
-- [ ] **1.4.8** Escrever o teste da página
+- [ ] **1.4.1** Criar o `docker-compose.yml` com o PostgreSQL
+- [ ] **1.4.2** Criar o `.env.example`, sem nenhum segredo
+- [ ] **1.4.3** Criar o seu `.env`
+- [ ] **1.4.4** Ligar o banco com um comando
+- [ ] **1.4.5** Conectar o Spring ao banco
+- [ ] **1.4.6** Criar a primeira migração com o Flyway: a tabela de agências
+- [ ] **1.4.7** Criar a classe Java que representa a tabela
+- [ ] **1.4.8** Criar o repositório, que busca e grava
+- [ ] **1.4.9** Testar com um PostgreSQL de verdade, usando o Testcontainers
+- [ ] **1.4.10** Criar os dados de exemplo
+- [ ] **1.4.11** Ver a tabela preenchida
 
-### 1.5 Testes automáticos
+### 1.5 Criar o site
 
-- [ ] **1.5.1** Criar o fluxo de testes do GitHub
-- [ ] **1.5.2** Rodar lint, tipos e testes a cada Pull Request
-- [ ] **1.5.3** Abrir o primeiro Pull Request
-- [ ] **1.5.4** Causar um erro de propósito e ver o teste barrar
-- [ ] **1.5.5** Corrigir e ver ficar verde
-- [ ] **1.5.6** 👩 Juntar o Pull Request à `main`
+- [ ] **1.5.1** Gerar a pasta `frontend` com o Angular
+- [ ] **1.5.2** Conhecer cada pasta e arquivo que nasceu
+- [ ] **1.5.3** Configurar o lint e a formatação
+- [ ] **1.5.4** Instalar o Angular Material
+- [ ] **1.5.5** Escolher as cores, combinando com o Nico
+- [ ] **1.5.6** Escolher a letra e os tamanhos
+- [ ] **1.5.7** Criar o primeiro componente
+- [ ] **1.5.8** Usar um `signal` e ver a tela mudar sozinha
+- [ ] **1.5.9** Chamar o servidor e mostrar a resposta
+- [ ] **1.5.10** Mostrar um aviso quando o servidor não responder
+- [ ] **1.5.11** Escrever o teste da página
 
-### 1.6 Fechar a etapa
+### 1.6 Medir se cabe no servidor grátis
 
-- [ ] **1.6.1** Criar o `docs/onde-mexer.md`
-- [ ] **1.6.2** Escrever o resumo `docs/entenda/01-base.md`
-- [ ] **1.6.3** Ligar tudo do zero seguindo o README
-- [ ] **1.6.4** Anotar as horas reais e corrigir o prazo
+- [ ] **1.6.1** Criar o `Dockerfile` do servidor
+- [ ] **1.6.2** Rodar com o mesmo limite do Render: 512 MB de memória
+- [ ] **1.6.3** Anotar a memória usada e o tempo para ligar
+- [ ] **1.6.4** Ajustar o Java para gastar menos
+- [ ] **1.6.5** Ver quantas horas grátis a Trilha Celeste já usa no Render
+- [ ] **1.6.6** 👩 Decidir como dividir as horas entre os dois projetos
+
+### 1.7 Testes automáticos
+
+- [ ] **1.7.1** Criar o fluxo de testes do GitHub
+- [ ] **1.7.2** Conferir formatação e testes do Java a cada Pull Request
+- [ ] **1.7.3** Conferir lint, testes e build do Angular a cada Pull Request
+- [ ] **1.7.4** Abrir o primeiro Pull Request
+- [ ] **1.7.5** Causar um erro de propósito e ver o teste barrar
+- [ ] **1.7.6** Corrigir e ver ficar verde
+- [ ] **1.7.7** 👩 Juntar o Pull Request à `main`
+
+### 1.8 Fechar a etapa
+
+- [ ] **1.8.1** Criar o `docs/onde-mexer.md`
+- [ ] **1.8.2** Escrever o resumo `docs/entenda/01-base.md`
+- [ ] **1.8.3** Ligar tudo do zero seguindo o README
+- [ ] **1.8.4** Anotar as horas reais e corrigir o prazo
 
 ---
 
@@ -118,19 +143,24 @@ As regras do sistema estão em [plano.md](plano.md).
 - [ ] **2.1.3** Criar site e ligação entre cliente e site
 - [ ] **2.1.4** Criar conversa e mensagem
 - [ ] **2.1.5** Rodar a migração
-- [ ] **2.1.6** Criar as pessoas e os sites de exemplo
-- [ ] **2.1.7** Testar que uma agência não vê a outra
+- [ ] **2.1.6** Criar as classes e os repositórios em Java
+- [ ] **2.1.7** Criar as pessoas e os sites de exemplo
+- [ ] **2.1.8** Testar que uma agência não vê a outra
 
 ### 2.2 Entrar e sair
 
-- [ ] **2.2.1** Instalar o Better Auth
-- [ ] **2.2.2** Configurar o login com e-mail e senha
-- [ ] **2.2.3** Fechar o cadastro aberto
-- [ ] **2.2.4** Criar a tela de entrar
-- [ ] **2.2.5** Mostrar erro sem dizer se o e-mail existe
-- [ ] **2.2.6** Limitar as tentativas de senha
-- [ ] **2.2.7** Criar o botão de sair
-- [ ] **2.2.8** Testar sessão vencida
+- [ ] **2.2.1** Adicionar o Spring Security e ver tudo ser bloqueado
+- [ ] **2.2.2** Guardar a senha como hash
+- [ ] **2.2.3** Configurar o login com e-mail e senha
+- [ ] **2.2.4** Guardar a sessão no banco
+- [ ] **2.2.5** Ligar a proteção contra pedidos forjados (CSRF) nos dois lados
+- [ ] **2.2.6** Conferir que não existe cadastro aberto
+- [ ] **2.2.7** Criar a tela de entrar, com formulário do Angular
+- [ ] **2.2.8** Mostrar erro sem dizer se o e-mail existe
+- [ ] **2.2.9** Limitar as tentativas de senha
+- [ ] **2.2.10** Criar o botão de sair
+- [ ] **2.2.11** Impedir que a tela abra para quem não entrou
+- [ ] **2.2.12** Testar sessão vencida
 
 ### 2.3 Convite
 
@@ -143,7 +173,7 @@ As regras do sistema estão em [plano.md](plano.md).
 
 ### 2.4 Permissões
 
-- [ ] **2.4.1** Escrever a lista do que cada papel pode fazer
+- [ ] **2.4.1** Escrever a lista do que cada papel pode fazer, num `enum`
 - [ ] **2.4.2** Conferir a permissão em cada rota do servidor
 - [ ] **2.4.3** Mostrar em cada menu só o que a pessoa pode usar
 - [ ] **2.4.4** Testar a recusa de quem não entrou (401)
@@ -152,35 +182,39 @@ As regras do sistema estão em [plano.md](plano.md).
 
 ### 2.5 Chat
 
-- [ ] **2.5.1** Criar a rota de enviar mensagem
-- [ ] **2.5.2** Criar a rota de ler as mensagens
-- [ ] **2.5.3** Criar a tela da conversa
-- [ ] **2.5.4** Criar a caixa de escrever e o botão de enviar
-- [ ] **2.5.5** Mostrar "enviando" e "não foi enviada"
-- [ ] **2.5.6** Buscar mensagens novas sem recarregar a página
-- [ ] **2.5.7** Limitar o tamanho e a quantidade de mensagens
-- [ ] **2.5.8** Pôr o aviso "Não escreva dados pessoais"
-- [ ] **2.5.9** Testar no celular
+- [ ] **2.5.1** Criar o `record` que recebe a mensagem, com as regras de tamanho
+- [ ] **2.5.2** Criar a rota de enviar mensagem
+- [ ] **2.5.3** Criar a rota de ler as mensagens
+- [ ] **2.5.4** Criar o serviço do Angular que fala com o servidor
+- [ ] **2.5.5** Criar a tela da conversa
+- [ ] **2.5.6** Criar a caixa de escrever e o botão de enviar
+- [ ] **2.5.7** Mostrar "enviando" e "não foi enviada"
+- [ ] **2.5.8** Buscar mensagens novas sem recarregar a página
+- [ ] **2.5.9** Limitar o tamanho e a quantidade de mensagens
+- [ ] **2.5.10** Pôr o aviso "Não escreva dados pessoais"
+- [ ] **2.5.11** Testar no celular
 
 ### 2.6 Imagem
 
 - [ ] **2.6.1** Criar o botão de anexar
-- [ ] **2.6.2** Aceitar só JPG, PNG e WebP
-- [ ] **2.6.3** Conferir o tipo verdadeiro, não só o nome
-- [ ] **2.6.4** Limitar o tamanho
-- [ ] **2.6.5** Remover dados escondidos da foto, como a localização
-- [ ] **2.6.6** Mostrar a imagem na conversa
-- [ ] **2.6.7** Testar um arquivo falso com nome de imagem
+- [ ] **2.6.2** Escolher a biblioteca que lê WebP, que o Java não traz pronta
+- [ ] **2.6.3** Aceitar só JPG, PNG e WebP
+- [ ] **2.6.4** Conferir o tipo verdadeiro, não só o nome
+- [ ] **2.6.5** Limitar o tamanho
+- [ ] **2.6.6** Remover dados escondidos da foto, como a localização
+- [ ] **2.6.7** Mostrar a imagem na conversa
+- [ ] **2.6.8** Testar um arquivo falso com nome de imagem
 
 ### 2.7 O Nico na tela
 
-- [ ] **2.7.1** Levar o Nico para um componente do site
-- [ ] **2.7.2** Ligar o estado dele ao estado do pedido
-- [ ] **2.7.3** Escrever o estado também em texto
-- [ ] **2.7.4** Criar as placas "Bloqueado" e "Volto segunda"
-- [ ] **2.7.5** Parar os movimentos para quem prefere sem animação
-- [ ] **2.7.6** Mostrar um desenho parado se o 3D não abrir
-- [ ] **2.7.7** Medir se ele deixa a página lenta
+- [ ] **2.7.1** Levar o Nico para um componente do Angular
+- [ ] **2.7.2** Carregar o 3D só quando ele aparecer na tela
+- [ ] **2.7.3** Ligar o estado dele ao estado do pedido
+- [ ] **2.7.4** Escrever o estado também em texto
+- [ ] **2.7.5** Criar as placas "Bloqueado" e "Volto segunda"
+- [ ] **2.7.6** Parar os movimentos para quem prefere sem animação
+- [ ] **2.7.7** Mostrar um desenho parado se o 3D não abrir
+- [ ] **2.7.8** Medir se ele deixa a página lenta
 
 ### 2.8 Fechar a etapa
 
@@ -229,7 +263,7 @@ As regras do sistema estão em [plano.md](plano.md).
 ### 3.4 Estados do pedido
 
 - [ ] **3.4.1** Criar as tabelas de pedido e proposta
-- [ ] **3.4.2** Escrever os estados e as trocas permitidas
+- [ ] **3.4.2** Escrever os estados e as trocas permitidas, num `enum`
 - [ ] **3.4.3** Testar que não dá para pular a revisão
 - [ ] **3.4.4** Mostrar o andamento para o cliente
 - [ ] **3.4.5** Permitir que o cliente cancele até a aprovação
@@ -256,8 +290,8 @@ As regras do sistema estão em [plano.md](plano.md).
 ### 3.7 Fila
 
 - [ ] **3.7.1** Criar a tabela de tarefas
-- [ ] **3.7.2** Criar o programa que pega uma tarefa por vez
-- [ ] **3.7.3** Impedir que duas pessoas peguem a mesma tarefa
+- [ ] **3.7.2** Criar a classe que pega uma tarefa por vez, de tempos em tempos
+- [ ] **3.7.3** Impedir que a mesma tarefa seja feita duas vezes
 - [ ] **3.7.4** Tentar de novo quando falhar, com limite
 - [ ] **3.7.5** Testar o servidor caindo no meio de uma tarefa
 
@@ -313,11 +347,12 @@ As regras do sistema estão em [plano.md](plano.md).
 ### 4.1 Contrato da IA
 
 - [ ] **4.1.1** Definir o que ela recebe
-- [ ] **4.1.2** Definir o formato fixo da resposta
+- [ ] **4.1.2** Definir o formato fixo da resposta, num `record`
 - [ ] **4.1.3** Recusar resposta fora do formato
-- [ ] **4.1.4** Garantir que ela nunca receba chave nem dado de outro cliente
-- [ ] **4.1.5** Criar as respostas gravadas
-- [ ] **4.1.6** Rodar o caminho inteiro com elas
+- [ ] **4.1.4** Recusar campo a mais, que o Java aceitaria sem avisar
+- [ ] **4.1.5** Garantir que ela nunca receba chave nem dado de outro cliente
+- [ ] **4.1.6** Criar as respostas gravadas
+- [ ] **4.1.7** Rodar o caminho inteiro com elas
 
 ### 4.2 Ollama
 
@@ -326,7 +361,9 @@ As regras do sistema estão em [plano.md](plano.md).
 - [ ] **4.2.3** Baixar o modelo pequeno
 - [ ] **4.2.4** Fazer a primeira pergunta
 - [ ] **4.2.5** Medir o tempo de resposta no seu computador
-- [ ] **4.2.6** Ligar o Ollama ao servidor local
+- [ ] **4.2.6** Conhecer o Spring AI, a peça que conversa com os modelos
+- [ ] **4.2.7** Ligar o Ollama ao servidor local
+- [ ] **4.2.8** Medir a memória do servidor de novo
 
 ### 4.3 Instruções do Nico
 
@@ -374,203 +411,216 @@ As regras do sistema estão em [plano.md](plano.md).
 
 ---
 
-## Etapa 5: Plugin do WordPress
+## Etapa 5: Página do recrutador
 
-### 5.1 WordPress de teste
+### 5.1 Cópia particular
 
-- [ ] **5.1.1** Instalar o wp-env
-- [ ] **5.1.2** Ligar o WordPress no computador
-- [ ] **5.1.3** Criar um site fictício igual ao de exemplo
-- [ ] **5.1.4** Conhecer o painel e onde ficam os arquivos
+- [ ] **5.1.1** Criar uma cópia para cada visitante
+- [ ] **5.1.2** Entrar sem cadastro
+- [ ] **5.1.3** Separar os dados de cada cópia
+- [ ] **5.1.4** Testar que um visitante não vê o outro
+- [ ] **5.1.5** Apagar a cópia depois de 24 horas
+- [ ] **5.1.6** Criar o botão "Começar de novo"
 
-### 5.2 Plugin vazio
+### 5.2 Tela dividida
 
-- [ ] **5.2.1** Criar a pasta e o arquivo principal
-- [ ] **5.2.2** Escrever o cabeçalho e a licença
-- [ ] **5.2.3** Ativar no WordPress
-- [ ] **5.2.4** Mostrar uma mensagem, para ver o gancho funcionando
-- [ ] **5.2.5** Preparar o PHPUnit e o primeiro teste
-- [ ] **5.2.6** Pôr os testes do plugin no GitHub
+- [ ] **5.2.1** Pôr o cliente de um lado e o desenvolvedor do outro
+- [ ] **5.2.2** Mostrar o site de exemplo mudando
+- [ ] **5.2.3** Criar três pedidos prontos para clicar
+- [ ] **5.2.4** Mostrar o próximo passo em cada momento
+- [ ] **5.2.5** Adaptar para o celular
 
-### 5.3 Conectar o site
+### 5.3 Tente enganar a IA
 
-- [ ] **5.3.1** Criar o botão "Conectar site" no painel do Nico
-- [ ] **5.3.2** Gerar o par de chaves
-- [ ] **5.3.3** Guardar a chave secreta criptografada
-- [ ] **5.3.4** Criar a tela "Autorizar" no WordPress
-- [ ] **5.3.5** Permitir só para o administrador do WordPress
-- [ ] **5.3.6** Guardar a chave pública no plugin
-- [ ] **5.3.7** Testar código de conexão vencido e repetido
-- [ ] **5.3.8** Mostrar "conectado" dos dois lados
+- [ ] **5.3.1** Criar a caixa de ataque
+- [ ] **5.3.2** Criar exemplos de ataque para clicar
+- [ ] **5.3.3** Mostrar o que a IA propôs
+- [ ] **5.3.4** Mostrar a regra que bloqueou
+- [ ] **5.3.5** Mostrar que o site não mudou
+- [ ] **5.3.6** Pôr o Nico com a placa "Bloqueado"
 
-### 5.4 Conferir cada pedido
+### 5.4 Simular um domingo
 
-- [ ] **5.4.1** Assinar o pedido no servidor
-- [ ] **5.4.2** Conferir a assinatura no plugin
-- [ ] **5.4.3** Recusar pedido vencido
-- [ ] **5.4.4** Recusar pedido repetido
-- [ ] **5.4.5** Recusar pedido feito para outro site
-- [ ] **5.4.6** Exigir HTTPS fora do computador
-- [ ] **5.4.7** Testar um pedido alterado
+- [ ] **5.4.1** Criar o botão
+- [ ] **5.4.2** Mostrar o aviso com a data da volta
+- [ ] **5.4.3** Voltar para o dia normal
+- [ ] **5.4.4** Permitir data simulada só na demonstração
 
-### 5.5 Ações permitidas
+### 5.5 Clareza e limites
 
-- [ ] **5.5.1** Criar a ação de ler um campo
-- [ ] **5.5.2** Criar a ação de trocar texto
-- [ ] **5.5.3** Criar a ação de trocar telefone
-- [ ] **5.5.4** Criar a ação de trocar horário
-- [ ] **5.5.5** Criar a ação de trocar imagem
-- [ ] **5.5.6** Conferir tudo de novo dentro do plugin
-- [ ] **5.5.7** Testar que nada fora da lista funciona
+- [ ] **5.5.1** Escrever o que é real e o que é de exemplo
+- [ ] **5.5.2** Mostrar qual IA respondeu
+- [ ] **5.5.3** Limitar o uso por visitante e por dia
+- [ ] **5.5.4** Usar a resposta gravada quando o limite acabar
+- [ ] **5.5.5** Pôr os botões de vídeo, código e contato
 
-### 5.6 Campos liberados
+### 5.6 Página inicial
 
-- [ ] **5.6.1** Listar os campos que podem mudar
-- [ ] **5.6.2** Criar a tela de escolher os campos
-- [ ] **5.6.3** Ligar um campo a todos os lugares em que ele aparece
-- [ ] **5.6.4** Testar um campo não liberado
+- [ ] **5.6.1** Escrever a frase principal
+- [ ] **5.6.2** Mostrar o Nico
+- [ ] **5.6.3** Explicar o caminho do pedido em poucos passos
+- [ ] **5.6.4** Pôr o botão da demonstração em destaque
 
-### 5.7 Prévia e publicação
+### 5.7 Acessibilidade
 
-- [ ] **5.7.1** Criar a prévia sem mudar o site público
-- [ ] **5.7.2** Abrir a prévia só para a equipe
-- [ ] **5.7.3** Fazer o link vencer em 24 horas
-- [ ] **5.7.4** Publicar depois da aprovação
-- [ ] **5.7.5** Conferir a mudança na página pública
-- [ ] **5.7.6** Limpar o cache, quando houver
-- [ ] **5.7.7** Desfazer
-- [ ] **5.7.8** Testar o site fora do ar
+- [ ] **5.7.1** Usar tudo só com o teclado
+- [ ] **5.7.2** Conferir com leitor de tela
+- [ ] **5.7.3** Conferir o contraste das cores
+- [ ] **5.7.4** Rodar o teste automático de acessibilidade
 
-### 5.8 Desligar
+### 5.8 Fechar a etapa
 
-- [ ] **5.8.1** Desligar pelo painel do Nico
-- [ ] **5.8.2** Desligar pelo WordPress
-- [ ] **5.8.3** Trocar as chaves
-- [ ] **5.8.4** Apagar os dados ao desinstalar
-
-### 5.9 Fechar a etapa
-
-- [ ] **5.9.1** Fazer os quatro ajustes no WordPress de teste
-- [ ] **5.9.2** Atualizar o `docs/onde-mexer.md`
-- [ ] **5.9.3** Escrever o resumo `docs/entenda/05-plugin.md`
-- [ ] **5.9.4** Anotar as horas reais e corrigir o prazo
+- [ ] **5.8.1** 👩 Pedir para alguém testar sem ajuda
+- [ ] **5.8.2** Corrigir onde a pessoa travou
+- [ ] **5.8.3** Escrever o resumo `docs/entenda/05-demonstracao.md`
+- [ ] **5.8.4** Anotar as horas reais e corrigir o prazo
 
 ---
 
-## Etapa 6: Página do recrutador
+## Etapa 6: Segurança e publicação
 
-### 6.1 Cópia particular
+### 6.1 Revisão de segurança
 
-- [ ] **6.1.1** Criar uma cópia para cada visitante
-- [ ] **6.1.2** Entrar sem cadastro
-- [ ] **6.1.3** Separar os dados de cada cópia
-- [ ] **6.1.4** Testar que um visitante não vê o outro
-- [ ] **6.1.5** Apagar a cópia depois de 24 horas
-- [ ] **6.1.6** Criar o botão "Começar de novo"
+- [ ] **6.1.1** Conferir as proteções do plano que já existem no sistema
+- [ ] **6.1.2** Ligar cada proteção a um teste
+- [ ] **6.1.3** Tentar aprovar sem ser desenvolvedor
+- [ ] **6.1.4** Tentar ver dados de outra agência
+- [ ] **6.1.5** Tentar mandar arquivo perigoso
+- [ ] **6.1.6** Tentar fazer o servidor chamar um endereço escondido
+- [ ] **6.1.7** Procurar segredos no histórico do Git
+- [ ] **6.1.8** Conferir as dependências
+- [ ] **6.1.9** Corrigir o que aparecer
 
-### 6.2 Tela dividida
+### 6.2 Privacidade
 
-- [ ] **6.2.1** Pôr o cliente de um lado e o desenvolvedor do outro
-- [ ] **6.2.2** Mostrar o site de exemplo mudando
-- [ ] **6.2.3** Criar três pedidos prontos para clicar
-- [ ] **6.2.4** Mostrar o próximo passo em cada momento
-- [ ] **6.2.5** Adaptar para o celular
+- [ ] **6.2.1** Listar o que guardamos e por quanto tempo
+- [ ] **6.2.2** Escrever a página de privacidade
+- [ ] **6.2.3** Criar a forma de apagar os dados
+- [ ] **6.2.4** Apagar sozinho o que passou do prazo
 
-### 6.3 Tente enganar a IA
+### 6.3 Colocar no ar
 
-- [ ] **6.3.1** Criar a caixa de ataque
-- [ ] **6.3.2** Criar exemplos de ataque para clicar
-- [ ] **6.3.3** Mostrar o que a IA propôs
-- [ ] **6.3.4** Mostrar a regra que bloqueou
-- [ ] **6.3.5** Mostrar que o site não mudou
-- [ ] **6.3.6** Pôr o Nico com a placa "Bloqueado"
+- [ ] **6.3.1** 👩 Criar o banco no Neon
+- [ ] **6.3.2** 👩 Criar o servidor no Render, com o `Dockerfile`
+- [ ] **6.3.3** 👩 Criar o site na Vercel
+- [ ] **6.3.4** 👩 Colocar os segredos em cada painel
+- [ ] **6.3.5** Conferir se `suportedonico.vercel.app` está livre
+- [ ] **6.3.6** Aplicar as migrações
+- [ ] **6.3.7** 👩 Dar o ok para publicar
+- [ ] **6.3.8** Publicar o servidor e depois o site
 
-### 6.4 Simular um domingo
+### 6.4 Conferir no ar
 
-- [ ] **6.4.1** Criar o botão
-- [ ] **6.4.2** Mostrar o aviso com a data da volta
-- [ ] **6.4.3** Voltar para o dia normal
-- [ ] **6.4.4** Permitir data simulada só na demonstração
+- [ ] **6.4.1** Fazer o caminho inteiro no ar
+- [ ] **6.4.2** Testar com o seu computador ligado
+- [ ] **6.4.3** Testar com o seu computador desligado
+- [ ] **6.4.4** Testar no celular
+- [ ] **6.4.5** Criar a tela de espera do servidor
+- [ ] **6.4.6** Aplicar a divisão das horas grátis decidida na etapa 1
+- [ ] **6.4.7** Causar um erro e achar no registro do servidor
+- [ ] **6.4.8** Medir quanto o servidor demora para acordar
+- [ ] **6.4.9** Voltar para uma versão anterior, como treino
 
-### 6.5 Clareza e limites
+### 6.5 Fechar a etapa
 
-- [ ] **6.5.1** Escrever o que é real e o que é de exemplo
-- [ ] **6.5.2** Mostrar qual IA respondeu
-- [ ] **6.5.3** Limitar o uso por visitante e por dia
-- [ ] **6.5.4** Usar a resposta gravada quando o limite acabar
-- [ ] **6.5.5** Pôr os botões de vídeo, código e contato
-
-### 6.6 Página inicial
-
-- [ ] **6.6.1** Escrever a frase principal
-- [ ] **6.6.2** Mostrar o Nico
-- [ ] **6.6.3** Explicar o caminho do pedido em poucos passos
-- [ ] **6.6.4** Pôr o botão da demonstração em destaque
-
-### 6.7 Acessibilidade
-
-- [ ] **6.7.1** Usar tudo só com o teclado
-- [ ] **6.7.2** Conferir com leitor de tela
-- [ ] **6.7.3** Conferir o contraste das cores
-- [ ] **6.7.4** Rodar o teste automático de acessibilidade
-
-### 6.8 Fechar a etapa
-
-- [ ] **6.8.1** 👩 Pedir para alguém testar sem ajuda
-- [ ] **6.8.2** Corrigir onde a pessoa travou
-- [ ] **6.8.3** Escrever o resumo `docs/entenda/06-demonstracao.md`
-- [ ] **6.8.4** Anotar as horas reais e corrigir o prazo
+- [ ] **6.5.1** Escrever o `docs/publicar.md`
+- [ ] **6.5.2** Escrever o resumo `docs/entenda/06-publicacao.md`
+- [ ] **6.5.3** Anotar as horas reais e corrigir o prazo
 
 ---
 
-## Etapa 7: Segurança e publicação
+## Etapa 7: Plugin do WordPress
 
-### 7.1 Revisão de segurança
+### 7.1 WordPress de teste
 
-- [ ] **7.1.1** Conferir as 13 proteções do plano
-- [ ] **7.1.2** Ligar cada proteção a um teste
-- [ ] **7.1.3** Tentar aprovar sem ser desenvolvedor
-- [ ] **7.1.4** Tentar ver dados de outra agência
-- [ ] **7.1.5** Tentar mandar arquivo perigoso
-- [ ] **7.1.6** Tentar fazer o servidor chamar um endereço escondido
-- [ ] **7.1.7** Procurar segredos no histórico do Git
-- [ ] **7.1.8** Conferir as dependências
-- [ ] **7.1.9** Corrigir o que aparecer
+- [ ] **7.1.1** Instalar o wp-env
+- [ ] **7.1.2** Ligar o WordPress no computador
+- [ ] **7.1.3** Criar um site fictício igual ao de exemplo
+- [ ] **7.1.4** Conhecer o painel e onde ficam os arquivos
 
-### 7.2 Privacidade
+### 7.2 Plugin vazio
 
-- [ ] **7.2.1** Listar o que guardamos e por quanto tempo
-- [ ] **7.2.2** Escrever a página de privacidade
-- [ ] **7.2.3** Criar a forma de apagar os dados
-- [ ] **7.2.4** Apagar sozinho o que passou do prazo
+- [ ] **7.2.1** Escrever as primeiras linhas em PHP e comparar com JavaScript
+- [ ] **7.2.2** Criar a pasta e o arquivo principal
+- [ ] **7.2.3** Escrever o cabeçalho e a licença
+- [ ] **7.2.4** Ativar no WordPress
+- [ ] **7.2.5** Mostrar uma mensagem, para ver o gancho funcionando
+- [ ] **7.2.6** Preparar o PHPUnit e o primeiro teste
+- [ ] **7.2.7** Pôr os testes do plugin no GitHub
 
-### 7.3 Colocar no ar
+### 7.3 Conectar o site
 
-- [ ] **7.3.1** 👩 Criar o banco no Neon
-- [ ] **7.3.2** 👩 Criar o servidor no Render
-- [ ] **7.3.3** 👩 Criar o site na Vercel
-- [ ] **7.3.4** 👩 Colocar os segredos em cada painel
-- [ ] **7.3.5** Conferir se `suportedonico.vercel.app` está livre
-- [ ] **7.3.6** Aplicar as migrações
-- [ ] **7.3.7** 👩 Dar o ok para publicar
-- [ ] **7.3.8** Publicar o servidor e depois o site
+- [ ] **7.3.1** Criar o botão "Conectar site" no painel do Nico
+- [ ] **7.3.2** Gerar o par de chaves
+- [ ] **7.3.3** Guardar a chave secreta criptografada
+- [ ] **7.3.4** Criar a tela "Autorizar" no WordPress
+- [ ] **7.3.5** Permitir só para o administrador do WordPress
+- [ ] **7.3.6** Guardar a chave pública no plugin
+- [ ] **7.3.7** Testar código de conexão vencido e repetido
+- [ ] **7.3.8** Mostrar "conectado" dos dois lados
 
-### 7.4 Conferir no ar
+### 7.4 Conferir cada pedido
 
-- [ ] **7.4.1** Fazer o caminho inteiro no ar
-- [ ] **7.4.2** Testar com o seu computador ligado
-- [ ] **7.4.3** Testar com o seu computador desligado
-- [ ] **7.4.4** Testar no celular
-- [ ] **7.4.5** Criar a tela de espera do servidor
-- [ ] **7.4.6** Criar a visita automática, para o site não dormir
-- [ ] **7.4.7** Causar um erro e achar no registro do servidor
-- [ ] **7.4.8** Voltar para uma versão anterior, como treino
+- [ ] **7.4.1** Assinar o pedido no servidor
+- [ ] **7.4.2** Conferir no PHP uma assinatura feita no Java
+- [ ] **7.4.3** Conferir a assinatura no plugin
+- [ ] **7.4.4** Recusar pedido vencido
+- [ ] **7.4.5** Recusar pedido repetido
+- [ ] **7.4.6** Recusar pedido feito para outro site
+- [ ] **7.4.7** Exigir HTTPS fora do computador
+- [ ] **7.4.8** Testar um pedido alterado
 
-### 7.5 Fechar a etapa
+### 7.5 Ações permitidas
 
-- [ ] **7.5.1** Escrever o `docs/publicar.md`
-- [ ] **7.5.2** Escrever o resumo `docs/entenda/07-publicacao.md`
-- [ ] **7.5.3** Anotar as horas reais e corrigir o prazo
+- [ ] **7.5.1** Criar a ação de ler um campo
+- [ ] **7.5.2** Criar a ação de trocar texto
+- [ ] **7.5.3** Criar a ação de trocar telefone
+- [ ] **7.5.4** Criar a ação de trocar horário
+- [ ] **7.5.5** Criar a ação de trocar imagem
+- [ ] **7.5.6** Conferir tudo de novo dentro do plugin
+- [ ] **7.5.7** Testar que nada fora da lista funciona
+
+### 7.6 Campos liberados
+
+- [ ] **7.6.1** Listar os campos que podem mudar
+- [ ] **7.6.2** Criar a tela de escolher os campos
+- [ ] **7.6.3** Ligar um campo a todos os lugares em que ele aparece
+- [ ] **7.6.4** Testar um campo não liberado
+
+### 7.7 Prévia e publicação
+
+- [ ] **7.7.1** Criar a prévia sem mudar o site público
+- [ ] **7.7.2** Abrir a prévia só para a equipe
+- [ ] **7.7.3** Fazer o link vencer em 24 horas
+- [ ] **7.7.4** Publicar depois da aprovação
+- [ ] **7.7.5** Conferir a mudança na página pública
+- [ ] **7.7.6** Limpar o cache, quando houver
+- [ ] **7.7.7** Desfazer
+- [ ] **7.7.8** Testar o site fora do ar
+
+### 7.8 Desligar
+
+- [ ] **7.8.1** Desligar pelo painel do Nico
+- [ ] **7.8.2** Desligar pelo WordPress
+- [ ] **7.8.3** Trocar as chaves
+- [ ] **7.8.4** Apagar os dados ao desinstalar
+
+### 7.9 Segurança e versão no ar
+
+- [ ] **7.9.1** Conferir as proteções do plano que são do plugin
+- [ ] **7.9.2** Conferir a lista completa das 13 proteções
+- [ ] **7.9.3** Ligar cada proteção do plugin a um teste
+- [ ] **7.9.4** Tentar usar um pedido copiado de outro site
+- [ ] **7.9.5** Atualizar a página de privacidade
+- [ ] **7.9.6** 👩 Dar o ok para publicar a versão com o plugin
+- [ ] **7.9.7** Publicar e fazer o caminho inteiro de novo
+
+### 7.10 Fechar a etapa
+
+- [ ] **7.10.1** Fazer os quatro ajustes no WordPress de teste
+- [ ] **7.10.2** Atualizar o `docs/onde-mexer.md`
+- [ ] **7.10.3** Escrever o resumo `docs/entenda/07-plugin.md`
+- [ ] **7.10.4** Anotar as horas reais e corrigir o prazo
 
 ---
 
@@ -619,29 +669,29 @@ As regras do sistema estão em [plano.md](plano.md).
 
 ## Prazo
 
-**Cerca de 90 horas do seu tempo, podendo chegar a 110.** É uma estimativa, não uma promessa. Escrever o código é a parte rápida. O que leva tempo é você ler, testar, entender e decidir, e é isso que faz você conseguir mexer nele depois.
+**Cerca de 130 horas do seu tempo, podendo chegar a 160.** É uma estimativa, não uma promessa. Ela subiu em relação à primeira versão porque Angular e Java são novos para você. O que leva tempo é você ler, testar, entender e decidir, e é isso que faz você conseguir mexer nele depois.
 
-Começando na segunda-feira, 4 de janeiro de 2027, e trabalhando só em dias de semana:
+Começando na segunda-feira, 4 de janeiro de 2027, e trabalhando de segunda a sexta, sem descontar feriados:
 
 | Seu ritmo | Duração | Termina entre |
 |---|---|---|
-| 1 hora por dia | 18 a 22 semanas | 7 de maio e 4 de junho |
-| **2 horas por dia** | **9 a 11 semanas** | **5 e 19 de março** |
-| 4 horas por dia | 5 a 6 semanas | 3 e 10 de fevereiro |
+| 1 hora por dia | 26 a 32 semanas | 2 de julho e 13 de agosto |
+| **2 horas por dia** | **13 a 16 semanas** | **2 de abril e 23 de abril** |
+| 4 horas por dia | 7 a 8 semanas | 17 de fevereiro e 26 de fevereiro |
 
 No ritmo de 2 horas por dia, sem imprevistos:
 
 | Etapa | Horas | Termina perto de |
 |---|---|---|
-| 1. Base | 5 | 6 de janeiro |
-| 2. Contas e chat | 12 | 14 de janeiro |
-| 3. Pedido sem IA | 16 | 26 de janeiro |
-| 4. IA | 12 | 3 de fevereiro |
-| 5. Plugin | 18 | 16 de fevereiro |
-| 6. Página do recrutador | 12 | 24 de fevereiro |
-| 7. Segurança e publicação | 8 | 2 de março |
-| 8. Mostrar o projeto | 7 | 5 de março |
+| 1. Base | 9 | 8 de janeiro |
+| 2. Contas e chat | 20 | 22 de janeiro |
+| 3. Pedido completo, sem IA | 24 | 9 de fevereiro |
+| 4. Inteligência artificial | 17 | 19 de fevereiro |
+| 5. Página do recrutador | 14 | 2 de março |
+| 6. Segurança e publicação | 14 | 11 de março |
+| 7. Plugin do WordPress | 24 | 29 de março |
+| 8. Mostrar o projeto | 8 | 2 de abril |
 
 Ao fim de cada etapa, comparamos as horas reais com estas e corrigimos o prazo.
 
-**Se precisar mostrar antes:** com as etapas 1, 2, 3, 4, 6 e 7 já existe um sistema completo no ar, com site de exemplo. São cerca de 65 horas. O plugin entra depois, e a página diz isso com clareza.
+**Dá para mostrar antes de terminar:** no fim da etapa 6, com cerca de 98 horas, já existe um sistema completo no ar, com site de exemplo. O plugin entra depois, e a página diz isso com clareza.

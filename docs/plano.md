@@ -168,12 +168,14 @@ O "desfazer" volta o campo alterado. Ele não substitui o backup completo da hos
 
 | Parte | Escolha | Por quê |
 |---|---|---|
-| Site e painel | React, TypeScript, Vite e Tailwind | Você já conhece |
-| Servidor | Node.js e Express, com Zod | Você já conhece |
-| Banco e fila | PostgreSQL com Prisma | Uma peça só para dados e tarefas |
-| Login | Better Auth | Você já usou, e aceita o Google depois |
+| Site e painel | Angular 22, TypeScript e Angular Material | Pedido em vagas de empresas grandes, e já traz rotas, formulários e testes |
+| Servidor | Java 25 e Spring Boot 4.2, com Maven | O par mais comum do Angular nas vagas que vimos |
+| Conferir a entrada | Bean Validation e `record` | Já faz parte do Spring |
+| Banco e fila | PostgreSQL, com Spring Data JPA e Flyway | Uma peça só para dados e tarefas |
+| Login | Spring Security, com a sessão guardada no banco | É o padrão do Spring, e aceita o Google depois |
+| IA | Spring AI | Fala com o Ollama, com serviços online e com o Claude do mesmo jeito |
 | Plugin | PHP, com a API de ações do WordPress | É o caminho oficial |
-| Testes | Vitest, Playwright e PHPUnit | Um para cada parte |
+| Testes | JUnit e Testcontainers no Java, Vitest no Angular, Playwright no caminho inteiro e PHPUnit no plugin | Um para cada parte |
 | Computador | Docker e wp-env | Quem baixar liga tudo igual |
 | No ar | Vercel, Render e Neon | Planos grátis |
 
@@ -194,6 +196,7 @@ flowchart LR
 |---|---|---|
 | Acesso ao site | Plugin com par de chaves | Senha de aplicativo (tem os poderes do usuário), SSH (poder demais) e OAuth (trabalhoso para o início) |
 | Quem publica | A IA prepara, e uma pessoa aprova | IA sozinha: um erro iria direto para o site do cliente |
+| Tecnologia | Angular e Java | React e Node: a Trilha Celeste já mostra os dois. O motivo completo está na [decisão 0001](decisoes/0001-angular-e-java.md) |
 | Formato | Sistema web | Aplicativo: o recrutador teria de instalar |
 | Prévia | Sistema de verdade com dados fictícios | Só vídeo (ninguém testa) e tudo simulado (parece falso) |
 
@@ -224,16 +227,16 @@ A marca WordPress só aparece para explicar o serviço, nunca no nome, no endere
 
 O passo a passo completo está em [passo-a-passo.md](passo-a-passo.md).
 
-1. **Base:** repositório, regras do projeto, testes automáticos e tudo ligando no computador
-2. **Chat e contas:** cliente, desenvolvedor e permissões
+1. **Base:** repositório, Java, Angular, banco, testes automáticos e a medida de memória do servidor
+2. **Contas e chat:** cliente, desenvolvedor e permissões
 3. **Pedido completo sem IA:** dias úteis, proposta, aprovação e desfazer, com o site de exemplo
 4. **IA:** os modelos, as 100 mensagens e a medição
-5. **Plugin:** conexão, prévia e publicação num WordPress de teste
-6. **Página do recrutador:** cópia particular e "Tente enganar a IA"
-7. **Revisão de segurança e publicação**
+5. **Página do recrutador:** cópia particular e "Tente enganar a IA"
+6. **Segurança e publicação**
+7. **Plugin:** conexão, prévia e publicação num WordPress de teste
 8. **Vídeo, README, portfólio e LinkedIn**
 
-A etapa 3 vem antes da IA de propósito: as regras precisam funcionar sozinhas.
+A etapa 3 vem antes da IA de propósito: as regras precisam funcionar sozinhas. O plugin ficou para depois da publicação: assim o sistema já está no ar quando você começar o PHP.
 
 ## 13. Riscos
 
@@ -241,8 +244,11 @@ A etapa 3 vem antes da IA de propósito: as regras precisam funcionar sozinhas.
 |---|---|
 | Espaço no computador (resolvido: 42,6 GB livres no C:) | Docker fica no C:, que é mais rápido, e os modelos do Ollama no D: |
 | Modelo pequeno errar mais | Medir, usar formato fixo e perguntar na dúvida |
-| Render dormir depois de 15 minutos parado | Tela de espera clara e visita automática |
+| Java não caber no servidor grátis (512 MB) | Medir na etapa 1, com o mesmo limite de memória. Se não couber, decidimos antes de construir o resto |
+| Render dormir depois de 15 minutos parado, e o Java demorar mais para acordar | Medir na etapa 1, tela de espera clara e vídeo como reserva |
+| O Render dá 750 horas por mês para a conta toda, e a Trilha Celeste usa a mesma conta | Decidir antes de publicar. Se as horas acabarem, os dois servidores param até o mês virar |
 | Plano grátis mudar | Trocar de modelo pela configuração; respostas gravadas como reserva |
+| Angular, Java e PHP serem novos para você | Uma novidade por vez, com exemplos curtos, e o plugin só na etapa 7 |
 | Projeto crescer demais | Só os quatro ajustes na primeira versão |
 
 ## 14. Pronto quando
@@ -257,13 +263,14 @@ A etapa 3 vem antes da IA de propósito: as regras precisam funcionar sozinhas.
 
 | Decisão | Sugestão |
 |---|---|
-| Repositório público desde o começo? | Sim: o histórico mostra como você trabalha |
+| Como dividir as 750 horas do Render com a Trilha Celeste | Medir na etapa 1 e decidir antes da publicação |
 | Qual serviço online grátis | Testar na etapa 4, com os limites daquele dia |
 | README em inglês também? | Sim, na etapa 8 |
-| Licença do código | MIT no sistema e GPL no plugin, que é o padrão do WordPress |
 
 ## Fontes conferidas em 30/12/2026
 
 - Ollama: [preços](https://ollama.com/pricing) (a nuvem deles é paga; no computador é grátis), [tamanho dos modelos](https://ollama.com/library/qwen3) e [formato fixo de resposta](https://docs.ollama.com/capabilities/structured-outputs)
 - Render: [quando o servidor dorme](https://render.com/docs/faq) e [plano grátis](https://render.com/articles/platforms-with-a-real-free-tier-for-developers-in-2026)
+- Angular: [versões e prazos](https://angular.dev/reference/releases). Spring Boot: [o que ele exige](https://docs.spring.io/spring-boot/4.2/system-requirements.html)
+- Render: [limites do plano grátis](https://render.com/docs/free) (512 MB, 750 horas por mês, dorme depois de 15 minutos)
 - Hugging Face: [regras dos Spaces](https://huggingface.co/docs/hub/spaces-overview) (rodar o Ollama lá, com Docker, exige plano pago)

@@ -33,6 +33,22 @@ Onde estas regras e uma skill discordarem, valem estas:
 - Toda mudança chega à `main` por Pull Request.
 - Ao abrir os desenhos do `brainstorming` no navegador, ligue `SUPERPOWERS_DISABLE_TELEMETRY=1`.
 
+## Tecnologias
+
+| Pasta | O que é |
+|---|---|
+| `backend/` | Java 25 e Spring Boot 4.2, com Maven (`mvnw`), Spring Data JPA, Flyway, Spring Security e Spring AI |
+| `frontend/` | Angular 22, Angular Material e SCSS. Sem Tailwind |
+| `plugin/` | Plugin do WordPress, em PHP |
+
+- Os exemplos das skills de Java e Angular são ponto de partida. Não traga Spring Modulith, Thymeleaf, TSID nem uma camada nova só porque a skill mostra: primeiro diga que problema resolve.
+- Tabela só muda por migração do Flyway. O Hibernate confere (`validate`), nunca cria. Migração que já está na `main` não se edita.
+- O que chega numa rota é um `record` com validação. Campo desconhecido é recusado: o Jackson aceita por padrão, então a configuração precisa ligar isso.
+- No Angular: `signal`, `computed` e `@if`/`@for`. Nada de `NgModule`.
+- O login usa cookie de sessão, com proteção CSRF ligada. Nada de token no `localStorage`.
+- O servidor precisa caber em 512 MB. Dependência nova que pese na memória, meça antes.
+- Java, Angular e PHP são novos para a Renata. Na primeira vez que algo aparecer, compare com o que há em JavaScript.
+
 ## A Renata quer entender o código
 
 - Divida cada etapa em partes pequenas: um Pull Request por parte, que dê para ler de uma vez.
@@ -47,7 +63,7 @@ Onde estas regras e uma skill discordarem, valem estas:
 ## Nunca
 
 - Dar à IA do produto a chave de um site, ou deixar que ela publique sem aprovação.
-- Colocar chave ou segredo no código, no log ou numa variável com prefixo `VITE_`.
+- Colocar chave ou segredo no código, no log ou em qualquer arquivo do `frontend`: tudo o que está nele chega ao navegador.
 - Confiar em regra conferida só na tela. O servidor confere de novo.
 - Usar dados de clientes reais em exemplos, testes, prints ou vídeo.
 - Adicionar uma dependência sem explicar o motivo.
