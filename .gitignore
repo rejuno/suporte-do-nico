@@ -1,0 +1,33 @@
+# Segredos nunca vão para o GitHub
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Pastas que o computador cria sozinho
+node_modules/
+vendor/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+*.log
+*.tsbuildinfo
+.vercel/
+
+# Arquivos do Windows e do Mac
+Thumbs.db
+.DS_Store
+
+# Ajustes pessoais das ferramentas
+.claude/settings.local.json
+
+# Aulas e anotações de estudo da Renata
+aprender/
+
+# Estas skills não informam licença: ficam só neste computador
+.claude/skills/better-auth-best-practices/
+.claude/skills/better-auth-security-best-practices/
+.claude/skills/organization-best-practices/

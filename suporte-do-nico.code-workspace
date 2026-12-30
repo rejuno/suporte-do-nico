@@ -1,0 +1,7 @@
+{
+  "folders": [{ "name": "Suporte do Nico", "path": "." }],
+  "settings": {
+    "files.exclude": { "**/node_modules": true },
+    "workbench.editorAssociations": { "*.md": "vscode.markdown.preview.editor" }
+  }
+}
