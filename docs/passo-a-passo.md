@@ -11,7 +11,7 @@ As regras do sistema estão em [plano.md](plano.md).
 | Etapa | Subpassos prontos | Horas estimadas |
 |---|---|---|
 | 0. Preparação | ✅ 9 de 9 | feito |
-| 1. Base | 11 de 65 | 9 |
+| 1. Base | 26 de 65 | 9 |
 | 2. Contas e chat | 0 de 63 | 20 |
 | 3. Pedido completo, sem IA | 0 de 77 | 24 |
 | 4. Inteligência artificial | 0 de 44 | 17 |
@@ -55,28 +55,28 @@ As regras do sistema estão em [plano.md](plano.md).
 - [x] **1.1.8** 👩 Criar o repositório público no GitHub ✅
 - [x] **1.1.9** 👩 Dar o ok para enviar o projeto ✅
 - [x] **1.1.10** Enviar e conferir no site do GitHub ✅
-- [ ] **1.1.11** 👩 Proteger a `main`: mudança só entra por Pull Request
+- [x] **1.1.11** 👩 Proteger a `main`: mudança só entra por Pull Request ✅
 - [x] **1.1.12** Trocar o plano para Angular e Java ✅
 
 ### 1.2 Preparar o computador
 
-- [ ] **1.2.1** 👩 Dar o ok para instalar o Java 25
-- [ ] **1.2.2** Instalar o Java 25 e conferir a versão
-- [ ] **1.2.3** Instalar no VS Code as extensões de Java e de Angular
-- [ ] **1.2.4** Escrever e rodar o primeiro programa em Java
-- [ ] **1.2.5** Comparar esse programa com o mesmo em JavaScript
+- [x] **1.2.1** 👩 Dar o ok para instalar o Java 25 ✅
+- [x] **1.2.2** Instalar o Java 25 e conferir a versão ✅
+- [x] **1.2.3** Instalar no VS Code as extensões de Java e de Angular ✅
+- [x] **1.2.4** Escrever e rodar o primeiro programa em Java ✅
+- [x] **1.2.5** Comparar esse programa com o mesmo em JavaScript ✅
 
 ### 1.3 Criar o servidor
 
-- [ ] **1.3.1** Gerar a pasta `backend` com o Spring Boot
-- [ ] **1.3.2** Conhecer cada pasta e arquivo que nasceu
-- [ ] **1.3.3** Ligar o servidor pela primeira vez
-- [ ] **1.3.4** Entender o `pom.xml`, a lista de dependências
-- [ ] **1.3.5** Configurar a formatação automática do código
-- [ ] **1.3.6** Criar a rota `/health`
-- [ ] **1.3.7** Escrever o teste da rota `/health`
-- [ ] **1.3.8** Abrir `/health` no navegador e ver a resposta
-- [ ] **1.3.9** Causar um erro e aprender a ler a mensagem do Java
+- [x] **1.3.1** Gerar a pasta `backend` com o Spring Boot ✅
+- [x] **1.3.2** Conhecer cada pasta e arquivo que nasceu ✅
+- [x] **1.3.3** Ligar o servidor pela primeira vez ✅
+- [x] **1.3.4** Entender o `pom.xml`, a lista de dependências ✅
+- [x] **1.3.5** Configurar a formatação automática do código ✅
+- [x] **1.3.6** Criar a rota `/health` ✅
+- [x] **1.3.7** Escrever o teste da rota `/health` ✅
+- [x] **1.3.8** Abrir `/health` no navegador e ver a resposta ✅
+- [x] **1.3.9** Causar um erro e aprender a ler a mensagem do Java ✅
 
 ### 1.4 Criar o banco
 

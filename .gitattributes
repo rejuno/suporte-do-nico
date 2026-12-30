@@ -1,2 +1,2 @@
-# Todos os computadores usam o mesmo fim de linha
 * text=auto eol=lf
+*.cmd text eol=crlf

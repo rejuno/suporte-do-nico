@@ -41,6 +41,8 @@ Onde estas regras e uma skill discordarem, valem estas:
 | `frontend/` | Angular 22, Angular Material e SCSS. Sem Tailwind |
 | `plugin/` | Plugin do WordPress, em PHP |
 
+Comandos, dentro de `backend`: `./mvnw spring-boot:run` liga, `./mvnw spotless:apply` formata e `./mvnw verify` testa e confere a formatação. Rode o `verify` antes de cada Pull Request.
+
 - Os exemplos das skills de Java e Angular são ponto de partida. Não traga Spring Modulith, Thymeleaf, TSID nem uma camada nova só porque a skill mostra: primeiro diga que problema resolve.
 - Tabela só muda por migração do Flyway. O Hibernate confere (`validate`), nunca cria. Migração que já está na `main` não se edita.
 - O que chega numa rota é um `record` com validação. Campo desconhecido é recusado: o Jackson aceita por padrão, então a configuração precisa ligar isso.
